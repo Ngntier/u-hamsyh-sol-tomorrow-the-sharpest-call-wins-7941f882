@@ -12,14 +12,17 @@ above $67, so a relief bounce toward the $70-72 resistance band is the
 likeliest path for tomorrow.
 """
 
+# Evidence path: 3 Dec flush to $62.35 on the NSA quantum scare ($2B+ longs
+# liquidated) -> buyers defend $67 -> relief bounce toward the $70-$72 band,
+# valid only while BTC holds above $51,000.
+
 import os
 
 CALL = (
-    "SOL closes tomorrow at $71.40. After defending the $62.61 low and "
-    "reclaiming $67 on $8.4B of volume, the oversold bounce — with BTC "
-    "at a 28-month low and RSI near 20 — has room to clear the $70.68 "
-    "high and the $70 round number; losing $65 breaks the reclaim and "
-    "voids this call."
+    "SOL closes tomorrow near $70-$72: after the NSA quantum-scare flush "
+    "drove it to $62.35 on 3 Dec and liquidated $2B+ of levered longs, "
+    "buyers defend $67 while BTC holds above $51,000, so a relief bounce "
+    "to the $70-$72 band is likeliest. Wrong if SOL loses $62.35."
 )
 
 
