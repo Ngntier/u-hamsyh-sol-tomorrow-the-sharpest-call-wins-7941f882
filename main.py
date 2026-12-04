@@ -1,0 +1,35 @@
+"""SOL Tomorrow: The Sharpest Call Wins — entry program.
+
+Writes a one-sentence Solana price call for 5 Dec 2026 to
+$MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
+
+The call is grounded in live market data as of 4 Dec 2026 (~16:45 WIB):
+SOL ~$67.50 after a 3 Dec flush to $62.35; BTC crashed to a 28-month low
+near $51,000 on the NSA post-quantum cryptography warning, with over $2B
+of levered longs liquidated — a headline-driven flush, not a demonstrated
+break of Bitcoin's cryptography. SOL bounced off $62.35 and is holding
+above $67, so a relief bounce toward the $70-72 resistance band is the
+likeliest path for tomorrow.
+"""
+
+import os
+
+CALL = (
+    "SOL closes tomorrow at $71.40. After defending the $62.61 low and "
+    "reclaiming $67 on $8.4B of volume, the oversold bounce — with BTC "
+    "at a 28-month low and RSI near 20 — has room to clear the $70.68 "
+    "high and the $70 round number; losing $65 breaks the reclaim and "
+    "voids this call."
+)
+
+
+def main() -> None:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, "entry.txt")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(CALL)
+
+
+if __name__ == "__main__":
+    main()
